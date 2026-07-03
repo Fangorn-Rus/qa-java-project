@@ -43,7 +43,10 @@ public class TestBurger {
 
     @Test
     public void testSetBuns(){
+        Burger burger = new Burger();
+        Bun bun = new Bun("sesame bun", 100f);
         burger.setBuns(bun);
+        assertEquals(200f, burger.getPrice(), 0.01f);
     }
 
     @Test
